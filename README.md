@@ -1,96 +1,107 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Shivam%20Gupta&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0f172a,100:1d4ed8&height=180&section=header&text=SHIVAM%20GUPTA&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%7C%20BCA%20STUDENT&descSize=14&descAlignY=65&animation=fadeIn" width="100%"/>
 
-# Hey, I'm Shivam Gupta 👋
+<br/>
 
-### 💻 BCA Student | Aspiring Full Stack Developer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile;Building+Ideas+Into+Reality;Learning+%7C+Building+%7C+Improving" />
 
-*Building ideas into real-world web applications.*
+<br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShivamGupta088)
+<a href="https://github.com/ShivamGupta088">
+<img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## `01` — WHO AM I?
 
-- 🎓 BCA Student at Integral University, Lucknow.
-- 💻 Interested in Web Development and Software Engineering.
-- 🌱 Currently improving my JavaScript and learning the MERN Stack.
-- 🔭 Working on real-world web development projects.
-- 🎯 Goal: Become a skilled Full Stack Developer.
-- ⚡ I believe in learning by building.
+```javascript
+const shivam = {
+  name: "Shivam Gupta",
+  education: "BCA Student",
+  role: "Aspiring Full Stack Developer",
+  location: "India",
+  interests: [
+    "Web Development",
+    "Software Engineering",
+    "Building Real Projects"
+  ],
+  currentlyLearning: ["JavaScript", "React", "Node.js"],
+  goal: "Build useful products and become a skilled developer"
+};
+```
 
 ---
 
-## 🛠️ Tech Stack
+## `02` — TECH ARSENAL
 
-**Currently Working With**
+<div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+
+<br/><br/>
 
 **Currently Learning**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
----
-
-## 📌 Featured Projects
-
-| Project | Description |
-|---|---|
-| 💰 CashWise | Personal transaction tracker |
-| 🎂 Age Calculator | Age calculation web application |
-| 💻 CodeWithShivam | Web development project |
-| 🛒 E-Commerce | E-commerce website |
-
-Explore all my projects here:
-
-[![Repositories](https://img.shields.io/badge/Explore%20My%20Repositories-Visit%20GitHub-blue?style=for-the-badge&logo=github)](https://github.com/ShivamGupta088?tab=repositories)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ShivamGupta088&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="95%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamGupta088&layout=compact&theme=tokyonight&hide_border=true" width="95%" />
-
-<img src="https://streak-stats.demolab.com?user=ShivamGupta088&theme=tokyonight&hide_border=true" width="95%" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## `03` — FEATURED PROJECTS
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ShivamGupta088)
+<a href="https://github.com/ShivamGupta088">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ShivamGupta088&repo=CashWise&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+| Project | Overview |
+|---|---|
+| CashWise | Finance tracking application |
+| Age Calculator | JavaScript based age calculator |
+| CodeWithShivam | Web development project |
+
+[EXPLORE ALL PROJECTS →](https://github.com/ShivamGupta088?tab=repositories)
+
+---
+
+## `04` — GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ShivamGupta088&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamGupta088&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=ShivamGupta088&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## `05` — CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/ShivamGupta088">
+<img src="https://img.shields.io/badge/GitHub-Follow-38BDF8?style=for-the-badge&logo=github"/>
+</a>
 
 <!-- Add your LinkedIn and Portfolio links here -->
 
-</div>
+<br/><br/>
 
----
+**BUILD. LEARN. REPEAT.**
 
-<div align="center">
-
-### 💙 Thanks for visiting my profile!
-
-*"Consistency beats talent when talent doesn't work consistently."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:0f172a,100:020617&height=110&section=footer" width="100%"/>
 
 </div>
